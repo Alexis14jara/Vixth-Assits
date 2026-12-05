@@ -1,0 +1,2 @@
+Coloca aquí la imagen de tu anuncio (en formato .jpg, .jpeg, .png o .webp).
+El bot tomará automáticamente la primera imagen de esta carpeta cuando toque enviar la publicidad (sorteo del 10% tras crear un sticker).

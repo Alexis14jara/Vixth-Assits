@@ -1,0 +1,22 @@
+{
+  "name": "vixth-assist",
+  "version": "1.0.0",
+  "description": "Vixth Assist - Bot de WhatsApp para crear stickers con sonido usando Node.js y Baileys. Creado por NovinhoDev (@novinho.dev).",
+  "main": "src/index.js",
+  "type": "module",
+  "author": "NovinhoDev (@novinho.dev)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "pair": "node src/index.js --pair",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.2",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
